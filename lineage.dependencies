@@ -4,7 +4,8 @@
     "target_path": "hardware/xiaomi"
   },
   {
-    "repository": "android_kernel_xiaomi_nabu",
-    "target_path": "kernel/xiaomi/nabu"
+    "repository": "huizzz10/android_kernel_xiaomi_nabu",
+    "target_path": "kernel/xiaomi/nabu",
+    "branch": "evo-17.0"
   }
 ]
