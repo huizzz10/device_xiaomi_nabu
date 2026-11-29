@@ -6,6 +6,7 @@
   {
     "repository": "huizzz10/android_kernel_xiaomi_nabu",
     "target_path": "kernel/xiaomi/nabu",
+    "remote": "github",
     "branch": "evo-17.0"
   }
 ]
