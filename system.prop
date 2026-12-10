@@ -45,3 +45,10 @@ persist.log.tag.QC2CODEC=S
 
 # Updater
 lineage.updater.uri=https://raw.githubusercontent.com/dev-harsh1998/ota/master/nb.json
+
+# InfinityX
+ro.product.marketname=Xiaomi Pad 5
+ro.infinity.soc=Qualcomm Snapdragon 860
+ro.infinity.camera=13MP + 8MP
+ro.infinity.battery=8720 mAh
+ro.infinity.display=2560x1600 , IPS LCD 120hz

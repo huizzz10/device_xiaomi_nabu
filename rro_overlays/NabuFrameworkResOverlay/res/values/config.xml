@@ -124,6 +124,9 @@
          The default is false. -->
     <bool name="config_suspendWhenScreenOffDueToProximity">true</bool>
 
+    <!-- Whether device supports double tap to wake -->
+    <bool name="config_supportDoubleTapWake">true</bool>
+
     <!-- Disable lockscreen rotation by default -->
     <bool name="config_enableLockScreenRotation">true</bool>
 
@@ -332,9 +335,6 @@
          autodetected from the Configuration. -->
     <bool name="config_showNavigationBar">true</bool>
 
-    <!-- Whether device supports double tap to wake -->
-    <bool name="config_supportDoubleTapWake">true</bool>
-
     <!-- ComponentName of a dream to show whenever the system would otherwise have
          gone to sleep.  When the PowerManager is asked to go to sleep, it will instead
          try to start this dream if possible.  The dream should typically call startDozing()
@@ -540,4 +540,11 @@
 
     <!-- Whether desktop mode is supported on the current device  -->
     <bool name="config_isDesktopModeSupported">true</bool>
+
+    <!-- SNTP client config: use China's official time source, the National Time Service
+         Center (NTSC) of the Chinese Academy of Sciences.
+         Items must be in the form: "ntp://<host>[:port]" -->
+    <string-array translatable="false" name="config_ntpServers">
+        <item>ntp://ntp.ntsc.ac.cn</item>
+    </string-array>
 </resources>

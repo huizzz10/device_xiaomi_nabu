@@ -1,0 +1,164 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: huizzz10 <dinghuiliao4@gmail.com>
+Date: Wed, 10 Dec 2026 00:00:00 +0800
+Subject: [PATCH] nabu: Simplified Chinese translations for SystemUI and framework-res
+
+SystemUI: dynamic island, USB mode picker, status bar icon labels, memory boost, accessibility descriptions, kg widget labels.
+framework-res: restart prompts (launcher/settings/system/SystemUI) and sleep mode notifications.
+
+Signed-off-by: huizzz10 <dinghuiliao4@gmail.com>
+---
+diff --git a/core/res/res/values-zh-rCN/infinity_strings.xml b/core/res/res/values-zh-rCN/infinity_strings.xml
+new file mode 100644
+index 000000000..a28441ca8
+--- /dev/null
++++ b/core/res/res/values-zh-rCN/infinity_strings.xml
+@@ -0,0 +1,32 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2008-2026 The Android Open Source Project
++
++     Licensed under the Apache License, Version 2.0 (the "License");
++     you may not use this file except in compliance with the License.
++     You may obtain a copy of the License at
++
++          http://www.apache.org/licenses/LICENSE-2.0
++
++     Unless required by applicable law or agreed to in writing, software
++     distributed under the License is distributed on an "AS IS" BASIS,
++     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++     See the License for the specific language governing permissions and
++     limitations under the License.
++-->
++<resources>
++
++    <string name="launcher_restart_title">需要重启桌面</string>
++    <string name="launcher_restart_message">为使所有更改生效，需要重启桌面。现在重启？</string>
++    <string name="settings_restart_title">需要重启设置</string>
++    <string name="settings_restart_message">为使所有更改生效，需要重启设置应用。现在重启？</string>
++    <string name="system_restart_title">需要重启系统</string>
++    <string name="system_restart_message">为使所有更改生效，需要重启系统。现在执行系统重启？</string>
++    <string name="systemui_restart_title">需要重启系统界面</string>
++    <string name="systemui_restart_message">为使所有更改生效，需要重启系统界面。现在重启？</string>
++    <string name="sleep_mode_notification_title">睡眠模式已开启</string>
++    <string name="sleep_mode_notification_content">点按以关闭睡眠模式</string>
++    <string name="sleep_mode_enabled_toast">睡眠模式已开启</string>
++    <string name="sleep_mode_disabled_toast">睡眠模式已关闭</string>
++    <string name="notification_channel_sleep">睡眠模式</string>
++</resources>
+diff --git a/packages/SystemUI/res/values-zh-rCN/cm_strings.xml b/packages/SystemUI/res/values-zh-rCN/cm_strings.xml
+index fdc6a0333..61113bd97 100644
+--- a/packages/SystemUI/res/values-zh-rCN/cm_strings.xml
++++ b/packages/SystemUI/res/values-zh-rCN/cm_strings.xml
+@@ -77,4 +77,8 @@
+     <string name="screenrecord_skip_time_summary">关闭3秒倒计时</string>
+     <string name="screenrecord_hevc_switch_label">HEVC编码</string>
+     <string name="screenrecord_hevc_switch_summary">使用效率更高的HEVC编码器</string>
++
++    <string name="quick_settings_infinity_memoryboost_label">内存加速</string>
++    <string name="quick_settings_infinity_memoryboost_no_ram">当前没有可释放的内存</string>
++    <string name="quick_settings_infinity_memoryboost_toast">已释放 %1$d MB 内存</string>
+ </resources>
+diff --git a/packages/SystemUI/res/values-zh-rCN/infinity_strings.xml b/packages/SystemUI/res/values-zh-rCN/infinity_strings.xml
+new file mode 100644
+index 000000000..d9f24e4ba
+--- /dev/null
++++ b/packages/SystemUI/res/values-zh-rCN/infinity_strings.xml
+@@ -0,0 +1,34 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2008-2026 The Android Open Source Project
++
++     Licensed under the Apache License, Version 2.0 (the "License");
++     you may not use this file except in compliance with the License.
++     You may obtain a copy of the License at
++
++          http://www.apache.org/licenses/LICENSE-2.0
++
++     Unless required by applicable law or agreed to in writing, software
++     distributed under the License is distributed on an "AS IS" BASIS,
++     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++     See the License for the specific language governing permissions and
++     limitations under the License.
++-->
++<resources>
++
++    <string name="disable_stacked_mobile_icons_title">禁用合并数据图标</string>
++    <string name="quick_settings_sleep_mode_label">睡眠模式</string>
++    <string name="refresh_rate_unknown">未知</string>
++    <string name="status_bar_small_mobile_data_title">小号移动数据图标</string>
++    <string name="status_bar_volte_icon_title">VoLTE</string>
++    <string name="status_bar_vonr_icon_title">VoNR</string>
++    <string name="status_bar_vowifi_icon_title">VoWiFi</string>
++    <string name="usb_charging_status">USB 充电中</string>
++    <string name="usb_mode_charging_only">仅充电</string>
++    <string name="usb_mode_file_transfer">文件传输</string>
++    <string name="usb_mode_midi">MIDI</string>
++    <string name="usb_mode_photo_transfer">照片和视频传输</string>
++    <string name="usb_mode_picker_title">选择 USB 模式</string>
++    <string name="usb_mode_tethering">USB 网络共享</string>
++    <string name="usb_mode_webcam">USB 摄像头</string>
++</resources>
+diff --git a/packages/SystemUI/res/values-zh-rCN/kg_widgets_strings.xml b/packages/SystemUI/res/values-zh-rCN/kg_widgets_strings.xml
+new file mode 100644
+index 000000000..2beabad1a
+--- /dev/null
++++ b/packages/SystemUI/res/values-zh-rCN/kg_widgets_strings.xml
+@@ -0,0 +1,29 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2008-2026 The Android Open Source Project
++
++     Licensed under the Apache License, Version 2.0 (the "License");
++     you may not use this file except in compliance with the License.
++     You may obtain a copy of the License at
++
++          http://www.apache.org/licenses/LICENSE-2.0
++
++     Unless required by applicable law or agreed to in writing, software
++     distributed under the License is distributed on an "AS IS" BASIS,
++     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++     See the License for the specific language governing permissions and
++     limitations under the License.
++-->
++<resources>
++
++    <string name="calculator">计算器</string>
++    <string name="camera">相机</string>
++    <string name="gallery">图库</string>
++    <string name="google_wallet">Google 钱包</string>
++    <string name="no_default_app_found">未找到默认的%1$s应用</string>
++    <string name="omnijaws_weather">OmniJaws</string>
++    <string name="quick_settings_data_label">移动数据</string>
++    <string name="quick_settings_ringer_label">铃声模式</string>
++    <string name="torch_active">手电筒已开启</string>
++    <string name="weather_data_unavailable">数据不可用</string>
++</resources>
+diff --git a/packages/SystemUI/res/values-zh-rCN/strings.xml b/packages/SystemUI/res/values-zh-rCN/strings.xml
+index 88f4a1420..64d731187 100644
+--- a/packages/SystemUI/res/values-zh-rCN/strings.xml
++++ b/packages/SystemUI/res/values-zh-rCN/strings.xml
+@@ -1893,4 +1893,23 @@
+     <string name="ace_attribution_settings_button_accessibility_description" msgid="8426163772933746374">"“设置”按钮"</string>
+     <string name="ace_attribution_thumbs_up_button_accessibility_description" msgid="3561722934830934360">"“我喜欢”反馈按钮"</string>
+     <string name="ace_attribution_thumbs_down_button_accessibility_description" msgid="5471283747650437662">"“不喜欢”反馈按钮"</string>
++
++    <string name="accessibility_status_bar_volte">VoLTE</string>
++    <string name="accessibility_status_bar_vonr">VoNR</string>
++    <string name="accessibility_status_bar_vowifi">Wi-Fi 通话</string>
++    <string name="dynamic_island_action_lap">计次</string>
++    <string name="dynamic_island_action_resume">继续</string>
++    <string name="dynamic_island_action_snooze">稍后提醒</string>
++    <string name="dynamic_island_action_stop">停止</string>
++    <string name="dynamic_island_alarm_active_title">闹钟</string>
++    <string name="dynamic_island_alarm_title">下一个闹钟</string>
++    <string name="dynamic_island_flashlight_enabled">已开启</string>
++    <string name="dynamic_island_flashlight_short">开</string>
++    <string name="dynamic_island_open_action">打开</string>
++    <string name="dynamic_island_open_clock_action">打开时钟</string>
++    <string name="dynamic_island_screen_record_active">正在录屏</string>
++    <string name="dynamic_island_screen_record_countdown">%1$s 秒后开始</string>
++    <string name="dynamic_island_screen_record_short">录屏</string>
++    <string name="dynamic_island_stopwatch_title">秒表</string>
++    <string name="zen_alarm_warning_indef">除非在此之前关闭，否则你将听不到下一个闹钟 %1$s</string>
+ </resources>

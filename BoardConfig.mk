@@ -99,7 +99,8 @@ TARGET_KERNEL_CONFIG := \
     vendor/sm8150-perf_defconfig \
     vendor/debugfs.config \
     vendor/xiaomi/sm8150-common.config \
-    vendor/xiaomi/nabu.config
+    vendor/xiaomi/nabu.config \
+    vendor/ksu.config
 
 TARGET_KERNEL_NO_GCC := true
 
@@ -131,7 +132,7 @@ BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := $(ALL_PARTITIONS)
 BOARD_USERDATAIMAGE_FILE_SYSTEM_TYPE := f2fs
 
 # This would get enabled based on the build flag WITH_GMS & WITHOUT_RESERVED_SIZE.
--include vendor/lineage/config/BoardConfigReservedSize.mk
+-include vendor/infinity/config/BoardConfigReservedSize.mk
 
 # Platform
 BOARD_VENDOR := xiaomi

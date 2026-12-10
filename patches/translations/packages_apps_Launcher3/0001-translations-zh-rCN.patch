@@ -1,0 +1,123 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: huizzz10 <dinghuiliao4@gmail.com>
+Date: Wed, 10 Dec 2026 00:00:00 +0800
+Subject: [PATCH] nabu: Simplified Chinese translations for Launcher3
+
+Dock/home settings: icon shape editor, folder styles, recents styles, drawer style, overview gestures, quickspace, category labels, theme related strings.
+
+Signed-off-by: huizzz10 <dinghuiliao4@gmail.com>
+---
+diff --git a/res/values-zh-rCN/infinity_strings.xml b/res/values-zh-rCN/infinity_strings.xml
+new file mode 100644
+index 0000000..0cf945b
+--- /dev/null
++++ b/res/values-zh-rCN/infinity_strings.xml
+@@ -0,0 +1,88 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2008-2026 The Android Open Source Project
++
++     Licensed under the Apache License, Version 2.0 (the "License");
++     you may not use this file except in compliance with the License.
++     You may obtain a copy of the License at
++
++          http://www.apache.org/licenses/LICENSE-2.0
++
++     Unless required by applicable law or agreed to in writing, software
++     distributed under the License is distributed on an "AS IS" BASIS,
++     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++     See the License for the specific language governing permissions and
++     limitations under the License.
++-->
++<resources>
++
++    <string name="ai_mode_not_available">AI 功能不可用</string>
++    <string name="audio_category_label">音频</string>
++    <string name="complex_clover_shape_title">复杂四叶形</string>
++    <string name="custom_seekbar_default_value">默认</string>
++    <string name="custom_seekbar_default_value_is_set">已设置默认值</string>
++    <string name="custom_seekbar_default_value_to_set">默认值：%s\n长按以设置</string>
++    <string name="custom_seekbar_value">值：%s</string>
++    <string name="diamond_shape_title">菱形</string>
++    <string name="drawer_list_summary">以默认列表视图显示应用，而不是分类文件夹</string>
++    <string name="drawer_list_title">默认列表视图</string>
++    <string name="drawer_style_ios">iOS 风格（仅主屏幕）</string>
++    <string name="egg_shape_title">蛋形</string>
++    <string name="freeform_gesture_threshold_reached">松开以打开浮动窗口</string>
++    <string name="google_app_not_system_summary">Google 应用未作为系统应用安装，仅从 Play 商店安装无法让此功能生效。</string>
++    <string name="google_apps_category_label">Google 应用</string>
++    <string name="hotseat_qsb_space_title">搜索栏顶部间距</string>
++    <string name="icon_shape_apply">应用</string>
++    <string name="icon_shape_corner_bottom_left">左下</string>
++    <string name="icon_shape_corner_bottom_right">右下</string>
++    <string name="icon_shape_corner_cut">切角</string>
++    <string name="icon_shape_corner_round">圆角</string>
++    <string name="icon_shape_corner_smooth">平滑</string>
++    <string name="icon_shape_corner_top_left">左上</string>
++    <string name="icon_shape_corner_top_right">右上</string>
++    <string name="icon_shape_custom">自定义</string>
++    <string name="icon_shape_custom_create">创建自定义形状</string>
++    <string name="icon_shape_custom_edit">编辑自定义形状</string>
++    <string name="icon_shape_custom_title">自定义形状</string>
++    <string name="icon_shape_default_label">系统默认</string>
++    <string name="icon_shape_presets">预设</string>
++    <string name="icon_shape_title">图标形状</string>
++    <string name="image_category_label">图片</string>
++    <string name="label_ai_mode">AI 模式</string>
++    <string name="navbar_burn_in_interval_title">移位间隔</string>
++    <string name="navbar_burn_in_protection_summary">定期移动底部导航栏，以防 OLED 烧屏。</string>
++    <string name="navbar_burn_in_protection_title">导航栏防烧屏</string>
++    <string name="news_category_label">新闻</string>
++    <string name="others_category_label">其他</string>
++    <string name="overview_gesture_action_freeform">以浮动窗口打开</string>
++    <string name="overview_gesture_action_split_screen">启动分屏</string>
++    <string name="overview_gesture_action_title">上滑操作</string>
++    <string name="overview_gesture_summary">在最近任务中上滑应用以触发所选操作</string>
++    <string name="overview_gesture_threshold_summary">数值越小触发越早，数值越大需要滑动越长的距离</string>
++    <string name="overview_gesture_threshold_title">滑动距离</string>
++    <string name="overview_gesture_title">最近任务上滑操作</string>
++    <string name="pref_grayscale_icon_map_lawn_summary">使用 LawnIcons 作为主题图标，覆盖 Pixel 自带主题图标\n⚠️ 应用更改需重启设备，然后在“壁纸和样式”中关闭并重新开启主题图标功能</string>
++    <string name="pref_grayscale_icon_map_lawn_title">使用 LawnIcons 作为主题图标</string>
++    <string name="productivity_category_label">效率</string>
++    <string name="qsb_outer_opacity_summary">调整搜索栏外形的透明度</string>
++    <string name="quickspace_clock_color_summary">更改时钟首位数字的颜色</string>
++    <string name="quickspace_clock_color_title">Quickspace 时钟颜色</string>
++    <string name="quickspace_clock_summary">在 Quickspace 中显示时间</string>
++    <string name="quickspace_clock_title">显示 Quickspace 时钟</string>
++    <string name="recents_clear_all_preserve_active_summary">按下“全部清除”时，防止正在使用的应用被清除。</string>
++    <string name="recents_clear_all_preserve_active_title">全部清除时保留正在使用的应用</string>
++    <string name="recents_style_default">默认</string>
++    <string name="recents_style_ios">iOS 风格</string>
++    <string name="recents_style_oxygen">OxygenOS 风格</string>
++    <string name="recents_style_staple">Kami 风格</string>
++    <string name="recents_style_stock">缩放效果</string>
++    <string name="recents_style_title">最近任务布局样式</string>
++    <string name="social_category_label">社交</string>
++    <string name="swipe_down_to_lock_summary">在最近任务卡片上向下滑动以锁定或解锁，使其不被清除</string>
++    <string name="swipe_down_to_lock_title">在任务上向下滑动以切换锁定</string>
++    <string name="system_apps_category_label">系统应用</string>
++    <string name="very_sunny_shape_title">大晴天</string>
++    <string name="video_category_label">视频</string>
++    <string name="weather_settings_summary">设置图标包和天气服务</string>
++    <string name="weather_settings_title">天气设置</string>
++</resources>
+diff --git a/res/values-zh-rCN/strings.xml b/res/values-zh-rCN/strings.xml
+index ad609dc..4d371d0 100644
+--- a/res/values-zh-rCN/strings.xml
++++ b/res/values-zh-rCN/strings.xml
+@@ -275,4 +275,15 @@
+     <string name="organizer_create_screen_title" msgid="1052454457895703433">"创建屏幕"</string>
+     <string name="organizer_create_screen_description" msgid="3224132391919219061">"选择一个类别，以便从手机添加应用和微件"</string>
+     <string name="organizer_choose_layout_title" msgid="127228966942084947">"选择布局"</string>
++
++    <string name="action_customize_folder">自定义</string>
++    <string name="action_enlarge">放大</string>
++    <string name="action_minimize">缩小</string>
++    <string name="auto_add_shortcuts_forced_ios_summary">使用 iOS 风格应用抽屉时无法关闭</string>
++    <string name="folder_cover_text_hint">表情符号</string>
++    <string name="folder_style_circle">圆形</string>
++    <string name="folder_style_cover">封面</string>
++    <string name="folder_style_grid">网格</string>
++    <string name="folder_style_picker_title">文件夹样式</string>
++    <string name="folder_style_quadrant">四象限</string>
+ </resources>

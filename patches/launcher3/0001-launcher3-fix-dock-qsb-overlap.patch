@@ -1,0 +1,68 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: huizzz10 <dinghuiliao4@gmail.com>
+Date: Wed, 9 Dec 2026 22:00:00 +0800
+Subject: [PATCH] Launcher3: keep hotseat QSB padding in sync with its placement
+
+getHotseatLayoutPadding() additionally gated the "taskbar present" case on
+the enable_taskbar setting, while getQsbOffsetY() and
+getHotseatBarBottomPadding() look at isTaskbarPresent() only. On a tablet
+with the taskbar turned off this reserved no space for the dock search bar
+even though it is laid out at the top of the hotseat, so the search bar
+overlapped the dock icons (the icons were also clipped by the hotseat
+bounds).
+
+Drive the hotseat geometry from isTaskbarPresent() only, matching the QSB
+placement, and drop the now unused mEnableTaskbar field.
+
+Verified on nabu (1600x2560, 340dpi): with enable_taskbar=0 the hotseat
+padding top goes from 0px to 155px and the icon row moves from y=13..308
+to y=168..308, clearing the 0..134px search bar.
+
+Signed-off-by: huizzz10 <dinghuiliao4@gmail.com>
+---
+  src/com/android/launcher3/DeviceProfile.java | 11 +++++------
+  1 file changed, 5 insertions(+), 6 deletions(-)
+
+diff --git a/src/com/android/launcher3/DeviceProfile.java b/src/com/android/launcher3/DeviceProfile.java
+index 1fd2b82..6c199d8 100644
+--- a/src/com/android/launcher3/DeviceProfile.java
++++ b/src/com/android/launcher3/DeviceProfile.java
+@@ -135,7 +135,6 @@ public class DeviceProfile {
+ 
+     // Taskbar
+     private TaskbarProfile mTaskbarProfile;
+-    private final boolean mEnableTaskbar;
+ 
+     private float allAppsCellHeightMultiplier;
+     private boolean allAppsIconText;
+@@ -204,7 +203,6 @@ public class DeviceProfile {
+         mAllAppsProfile = new AllAppsProfile(new Point(0, 0), 0, 0, 0f, 0, 0, 0, 0, 0, 0,
+                 new Rect(), 0, 0);
+         mSysuiProfile = new SysuiProfile(0, 0, false);
+-        mEnableTaskbar = false;
+     }
+ 
+     DeviceProfile(
+@@ -258,8 +256,6 @@ public class DeviceProfile {
+                     (float) inv.getLauncherPrefs().get(LauncherPrefs.ROW_HEIGHT) / 100F;
+         allAppsIconText = inv.getLauncherPrefs().get(LauncherPrefs.SHOW_DRAWER_LABELS);
+ 
+-        mEnableTaskbar = isTaskbarEnabledBySetting(context, mDeviceProperties.isLargeScreen());
+-
+         mTaskbarProfile = TaskbarProfile.Factory.createTaskbarProfile(
+                 res,
+                 inv.taskbarModeUtil.isTransient(info),
+@@ -849,8 +845,11 @@ public class DeviceProfile {
+      * Returns the padding for hotseat view
+      */
+     public Rect getHotseatLayoutPadding(Context context) {
+-        boolean isTaskbarPresent = mDeviceProperties.getTaskbarConfiguration().isTaskbarPresent() &&
+-                mEnableTaskbar;
++        // The hotseat must reserve the same space that getQsbOffsetY() and
++        // getHotseatBarBottomPadding() use to place the QSB, and those only look at
++        // isTaskbarPresent(). Gating this on the taskbar setting as well made the QSB overlap
++        // the hotseat icons whenever the taskbar was disabled on a large screen.
++        boolean isTaskbarPresent = mDeviceProperties.getTaskbarConfiguration().isTaskbarPresent();
+         Rect hotseatBarPadding = new Rect();
+         if (isVerticalBarLayout()) {
+             // The hotseat icons will be placed in the middle of the hotseat cells.

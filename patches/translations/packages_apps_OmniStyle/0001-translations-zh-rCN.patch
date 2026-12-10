@@ -1,0 +1,27 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: huizzz10 <dinghuiliao4@gmail.com>
+Date: Wed, 10 Dec 2026 00:00:00 +0800
+Subject: [PATCH] nabu: Simplified Chinese translations for OmniStyle
+
+Header pack strings.
+
+Signed-off-by: huizzz10 <dinghuiliao4@gmail.com>
+---
+diff --git a/res/values-zh-rCN/strings.xml b/res/values-zh-rCN/strings.xml
+index 35496f0..53cc4cb 100644
+--- a/res/values-zh-rCN/strings.xml
++++ b/res/values-zh-rCN/strings.xml
+@@ -39,4 +39,13 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+   <string name="no_network_message">无网络连接</string>
+   <string name="download_wallpaper_list_failed_notice">加载壁纸目录失败</string>
+   <string name="wallpaper_default_name">壁纸</string>
++
++    <string name="browse_theme_header">主题页眉</string>
++    <string name="header_current">当前页眉</string>
++    <string name="header_empty_summary">已安装的页眉包会显示在这里</string>
++    <string name="header_empty_title">未安装页眉包</string>
++    <string name="header_pack_empty">此包中没有页眉</string>
++    <string name="header_pack_summary">%1$s · 作者 %2$s</string>
++    <string name="navigate_up">向上导航</string>
++    <string name="pick_header">选择页眉图片</string>
+ </resources>

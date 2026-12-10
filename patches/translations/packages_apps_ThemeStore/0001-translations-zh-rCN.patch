@@ -1,0 +1,115 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: huizzz10 <dinghuiliao4@gmail.com>
+Date: Wed, 10 Dec 2026 00:00:00 +0800
+Subject: [PATCH] nabu: Simplified Chinese translations for ThemeStore
+
+Theme store UI: components, icon packs, theme creator, search.
+
+Signed-off-by: huizzz10 <dinghuiliao4@gmail.com>
+---
+diff --git a/res/values-zh-rCN/axion_strings.xml b/res/values-zh-rCN/axion_strings.xml
+new file mode 100644
+index 0000000..34122ef
+--- /dev/null
++++ b/res/values-zh-rCN/axion_strings.xml
+@@ -0,0 +1,100 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!--
++     Copyright (C) 2008-2026 The Android Open Source Project
++
++     Licensed under the Apache License, Version 2.0 (the "License");
++     you may not use this file except in compliance with the License.
++     You may obtain a copy of the License at
++
++          http://www.apache.org/licenses/LICENSE-2.0
++
++     Unless required by applicable law or agreed to in writing, software
++     distributed under the License is distributed on an "AS IS" BASIS,
++     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++     See the License for the specific language governing permissions and
++     limitations under the License.
++-->
++<resources>
++
++    <string name="accent">强调色</string>
++    <string name="active">已启用</string>
++    <string name="active_theme_components">已启用的主题组件</string>
++    <string name="active_theme_components_desc">查看当前已应用到系统的所有组件</string>
++    <string name="advanced_overrides">高级：覆盖任意 drawable</string>
++    <string name="advanced_overrides_desc">按名称搜索并替换任意系统 drawable 资源</string>
++    <string name="aosp">AOSP</string>
++    <string name="app_icon_packs">应用图标包</string>
++    <string name="app_name">主题</string>
++    <string name="apply">应用</string>
++    <string name="apply_changes">应用更改</string>
++    <string name="axicons">AxIcons</string>
++    <string name="back">返回</string>
++    <string name="browse_for_icon_themes">浏览主题商店以安装图标主题</string>
++    <string name="check_back_later">稍后回来查看新主题</string>
++    <string name="clear">清除</string>
++    <string name="clear_all">全部清除</string>
++    <string name="components">组件</string>
++    <string name="components_installed">已安装 %1$d / %2$d 个组件</string>
++    <string name="create_theme">创建主题</string>
++    <string name="creator_guide_body">用你自己的图标替换系统状态栏图标。导入 PNG 或矢量图（建议 24\u00d724dp、透明背景、白色前景）。系统会自动为其着色以匹配你的主题。不必替换所有图标——只有你导入的图标会被覆盖。</string>
++    <string name="creator_guide_title">如何创建系统图标主题</string>
++    <string name="current_icons_label">当前</string>
++    <string name="default_system_icon_pack">默认系统图标包</string>
++    <string name="default_ui_style">默认（Axion）</string>
++    <string name="disable">停用</string>
++    <string name="download">下载</string>
++    <string name="downloading">正在下载 %s\u2026</string>
++    <string name="error_prefix">错误：%s</string>
++    <string name="failed_to_load_themes">主题加载失败</string>
++    <string name="featured">精选</string>
++    <string name="icon_style">图标样式</string>
++    <string name="icon_theme_components">图标主题组件</string>
++    <string name="import_drawable">导入</string>
++    <string name="install">安装</string>
++    <string name="installed">已安装</string>
++    <string name="installed_components">已安装组件</string>
++    <string name="installing">正在安装\u2026</string>
++    <string name="loading_themes">正在加载主题\u2026</string>
++    <string name="neutral">中性</string>
++    <string name="no_icon_themes_installed">未安装图标主题</string>
++    <string name="no_recent_searches">无最近搜索</string>
++    <string name="no_results_found">未找到结果</string>
++    <string name="no_theme_packages">未安装主题包</string>
++    <string name="no_theme_packages_desc">安装主题包以自定义系统图标和界面</string>
++    <string name="no_themes_available">没有可用主题</string>
++    <string name="no_themes_found">未找到主题</string>
++    <string name="pending_changes">待应用的更改</string>
++    <string name="recent_searches">最近搜索</string>
++    <string name="refresh">刷新</string>
++    <string name="remove">移除</string>
++    <string name="resume_installation">继续安装</string>
++    <string name="retry">重试</string>
++    <string name="save_and_apply">保存并应用</string>
++    <string name="save_and_apply_count">保存并应用（%d 个图标）</string>
++    <string name="search">搜索</string>
++    <string name="search_resource_hint">例如 ic_bluetooth、stat_sys_data、ic_qs_</string>
++    <string name="search_resource_name">资源名称</string>
++    <string name="search_results_count">找到 %d 个资源</string>
++    <string name="search_themes">搜索主题</string>
++    <string name="section_signal_icons">蜂窝信号图标</string>
++    <string name="section_wifi_icons">Wi-Fi 图标</string>
++    <string name="see_all">查看全部</string>
++    <string name="signal_icons_desc">替换状态栏中显示的 5 个蜂窝信号强度图标</string>
++    <string name="system_icons_title">系统图标</string>
++    <string name="system_themes_title">系统主题</string>
++    <string name="tags">标签</string>
++    <string name="theme_applied">已应用</string>
++    <string name="theme_creator_title">主题创建器</string>
++    <string name="theme_name">主题名称</string>
++    <string name="theme_name_hint">为你的主题命名，便于日后识别</string>
++    <string name="theme_not_applied">未应用</string>
++    <string name="themed_icons">主题图标</string>
++    <string name="themed_icons_desc">随壁纸颜色变化的单色图标</string>
++    <string name="themes">主题</string>
++    <string name="try_different_search">试试其他搜索词</string>
++    <string name="ui_style">界面风格</string>
++    <string name="uninstall">卸载</string>
++    <string name="update_to">更新到 v%s</string>
++    <string name="wifi_icons_desc">替换状态栏中显示的 5 个 Wi-Fi 信号强度图标</string>
++    <string name="your_icons_label">你的替换图标</string>
++</resources>
