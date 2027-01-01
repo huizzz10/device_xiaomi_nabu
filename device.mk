@@ -353,9 +353,7 @@ PRODUCT_PACKAGES += \
     NabuSettingsOverlay \
     NabuSettingsProviderOverlay \
     NabuSystemUIOverlay \
-    NabuWifiOverlay \
-    NabuLineagePlatformOverlay \
-    NabuLineageSettingsProviderOverlay
+    NabuWifiOverlay
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
 

@@ -8,7 +8,7 @@ persist.vendor.audio_hal.dsp_bit_width_enforce_mode=24
 
 # Camera
 camera.disable_zsl_mode=true
-vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.android.camera,org.lineageos.aperture,org.lineageos.aperture.dev
+vendor.camera.aux.packagelist=org.codeaurora.snapcam,com.android.camera,org.avium.camera
 
 # Charger
 ro.charger.disable_init_blank=true
@@ -43,5 +43,3 @@ persist.log.tag.QC2V4l2Codec=E
 persist.log.tag.SDM=S
 persist.log.tag.QC2CODEC=S
 
-# Updater
-lineage.updater.uri=https://raw.githubusercontent.com/dev-harsh1998/ota/master/nb.json
